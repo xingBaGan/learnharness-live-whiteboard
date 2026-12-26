@@ -1,0 +1,13 @@
+{
+  "apiVersion": 1,
+  "id": "live-whiteboard",
+  "name": "Live Whiteboard",
+  "icon": "presentation",
+  "version": "1.0.0",
+  "minAppVersion": "0.9.3",
+  "description": "Infinite Excalidraw chalkboard for step-by-step math & physics derivations with 60fps stroke animations, vector LaTeX formulas, parametric plots/FBDs, system voice narration, and optional Live2D companion lip-sync.",
+  "author": "xingBaGan",
+  "main": "main.js",
+  "backend": "backend.cjs",
+  "styles": "styles.css"
+}

@@ -1,0 +1,60 @@
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css" source("./ui");
+
+.lh-live-whiteboard {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.lh-wb-canvas-wrap {
+	position: relative;
+	flex: 1 1 0%;
+	min-height: 0;
+	width: 100%;
+	overflow: hidden;
+}
+
+.lh-wb-canvas-wrap .excalidraw-container,
+.lh-wb-canvas-wrap .excalidraw {
+	width: 100%;
+	height: 100%;
+}
+
+/* Always hide Excalidraw's HintViewer so it never overlaps frame titles */
+.lh-live-whiteboard .excalidraw .HintViewer {
+	display: none !important;
+}
+
+/* Compact docked mode: keep Excalidraw chrome out of the way inside 352px panels */
+.lh-wb-compact .excalidraw .App-toolbar-container,
+.lh-wb-compact .excalidraw .App-menu_top__left,
+.lh-wb-compact .excalidraw .App-menu_bottom,
+.lh-wb-compact .excalidraw .layer-ui__wrapper__footer-right,
+.lh-wb-compact .excalidraw .layer-ui__wrapper__footer-left {
+	display: none !important;
+}
+
+.lh-wb-overlay-canvas {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	z-index: 4;
+}
+
+.lh-wb-chalk-bg {
+	background-color: #162620;
+	color: #f5f5ef;
+}
+
+.lh-wb-paper-bg {
+	background-color: #faf9f5;
+	color: #1e1e1e;
+}
